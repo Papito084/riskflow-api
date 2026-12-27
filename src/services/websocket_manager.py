@@ -101,4 +101,4 @@ async def start_redis_pubsub_listener(
         logger.error("Unexpected error in Redis PubSub listener: %s", e)
     finally:
         await pubsub.punsubscribe(channel_pattern)
-        await pubsub.aclose()  # type: ignore[no-untyped-call]
+        await pubsub.aclose()
